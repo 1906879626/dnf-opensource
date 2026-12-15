@@ -3,6 +3,8 @@
 > 从最早的端一路修到 110 暗影岛：修好一版，放一版。
 > 每一版都配齐三样：**能跑的端 · 部署教程 · 修复记录（bug 台账）**。
 
+[![validate-repo](https://github.com/1906879626/dnf-opensource/actions/workflows/validate.yml/badge.svg?branch=main)](https://github.com/1906879626/dnf-opensource/actions/workflows/validate.yml)
+
 [项目说明](docs/00-项目说明.md) · [参与指南](CONTRIBUTING.md) · [版本总表](VERSIONS.md) · [路线图](ROADMAP.md) · [常见问题](docs/FAQ.md)
 
 > 仓库状态：v0.1 模板（2026-12-15 初建）。结构、规范、文案都还可以改，有想法直接提 Issue / PR。
