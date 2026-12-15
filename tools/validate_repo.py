@@ -14,7 +14,7 @@ import re
 import sys
 from pathlib import Path
 
-VERSIONS = ["50", "55", "60", "70", "75", "80", "85", "86", "90", "100", "110"]
+VERSIONS = ["50", "55", "60", "70", "75", "80", "85", "86", "90", "95", "100", "105", "110"]
 
 REQUIRED_FILES = [
     "README.md",

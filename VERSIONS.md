@@ -13,7 +13,9 @@
 | [v85](versions/v85/README.md) | `version/85` | 待认领 | 筹备中 | — | — |
 | [v86](versions/v86/README.md) | `version/86` | 待认领 | 筹备中 | — | — |
 | [v90](versions/v90/README.md) | `version/90` | 待认领 | 筹备中 | — | — |
+| [v95](versions/v95/README.md) | `version/95` | 待认领 | 筹备中 | — | — |
 | [v100](versions/v100/README.md) | `version/100` | 待认领 | 筹备中 | — | — |
+| [v105](versions/v105/README.md) | `version/105` | 待认领 | 筹备中 | — | — |
 | [v110](versions/v110/README.md) | `version/110` | 待认领 | 整理中 | — | 2026-12-15 |
 
 ## 怎么改
