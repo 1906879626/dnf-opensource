@@ -1,0 +1,71 @@
+name: 提交资料 / 教程 / 工具
+description: 分享旧端线索、补丁资料、修复笔记、教程、工具或资料目录。
+title: "[资料] "
+labels:
+  - 资料提交
+body:
+  - type: markdown
+    attributes:
+      value: |
+        转载或改自他人必须写清来源与授权；不要上传端、PVF、客户端资源、压缩包、密钥。
+  - type: dropdown
+    id: kind
+    attributes:
+      label: 类型
+      options:
+        - 旧端 / 补丁线索
+        - 修复笔记
+        - 教程
+        - 工具 / 脚本
+        - 资料目录
+        - 其他
+    validations:
+      required: true
+  - type: dropdown
+    id: version
+    attributes:
+      label: 涉及版本
+      options:
+        - "110 暗影岛"
+        - "100"
+        - "90"
+        - "86"
+        - "85"
+        - "80"
+        - "75"
+        - "70"
+        - "60"
+        - "55"
+        - "50"
+        - "跨版本 / 不确定"
+    validations:
+      required: true
+  - type: textarea
+    id: summary
+    attributes:
+      label: 内容说明
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: 来源与授权
+      description: 原创写「原创」；转载写原作者 / 来源链接 / 授权情况
+  - type: input
+    id: link
+    attributes:
+      label: 链接 / 附件说明
+      description: 小文本可直接贴；大文件只给网盘链接并写清校验值
+  - type: input
+    id: contact
+    attributes:
+      label: 联系方式（昵称 / QQ / GitHub）
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: 确认
+      options:
+        - label: 我确认内容里没有端、PVF、压缩包、密钥等禁止入库内容
+          required: true
+        - label: 转载内容已注明来源，或内容是原创且有授权
+          required: true

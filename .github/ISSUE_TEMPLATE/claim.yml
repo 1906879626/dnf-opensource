@@ -1,0 +1,60 @@
+name: 认领版本 / 担任维护人
+description: 认领一个版本，负责把它的端、教程、bug 台账维护起来。
+title: "[认领] "
+labels:
+  - 认领版本
+body:
+  - type: markdown
+    attributes:
+      value: |
+        先看仓库 `docs/02-版本维护人制度.md` 与 `docs/07-7天小任务.md`。
+        认领后先完成一个 7 天小任务，核心组确认后登记到 VERSIONS.md。
+  - type: dropdown
+    id: version
+    attributes:
+      label: 想认领的版本
+      options:
+        - "110 暗影岛"
+        - "100"
+        - "90"
+        - "86"
+        - "85"
+        - "80"
+        - "75"
+        - "70"
+        - "60"
+        - "55"
+        - "50"
+    validations:
+      required: true
+  - type: input
+    id: who
+    attributes:
+      label: 怎么称呼你 / QQ / GitHub
+    validations:
+      required: true
+  - type: textarea
+    id: holdings
+    attributes:
+      label: 你手里有什么
+      description: 端、补丁、修复笔记、资料、经验都算
+    validations:
+      required: true
+  - type: input
+    id: availability
+    attributes:
+      label: 每周能投入多少时间
+  - type: textarea
+    id: task_plan
+    attributes:
+      label: 7 天小任务打算做什么
+      description: 修一个 bug / 写一篇教程 / 跑通一次写踩坑 / 整理一份资料目录 / 补一份 bug 台账
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: 确认
+      options:
+        - label: 我读过并同意版本维护人制度、分支规范和合规声明
+          required: true
+        - label: 我确认不会把端、PVF、密钥等禁止内容提交进仓库
+          required: true

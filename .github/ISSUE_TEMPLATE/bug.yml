@@ -1,0 +1,70 @@
+name: 提交 Bug / 修复需求
+description: 报一个问题或需要修的东西；不需要你会修，说清楚现象就行。
+title: "[Bug] "
+labels:
+  - bug
+body:
+  - type: markdown
+    attributes:
+      value: |
+        提交前请看仓库 `docs/06-端与PVF不入库约定.md`：不要把端、PVF、密钥贴上来。
+        不确定的内容写「不确定」，别硬填。
+  - type: dropdown
+    id: version
+    attributes:
+      label: 涉及版本
+      options:
+        - "110 暗影岛"
+        - "100"
+        - "90"
+        - "86"
+        - "85"
+        - "80"
+        - "75"
+        - "70"
+        - "60"
+        - "55"
+        - "50"
+        - "跨版本 / 不确定"
+    validations:
+      required: true
+  - type: input
+    id: module
+    attributes:
+      label: 模块 / 位置
+      description: 如登录、频道、PVF 某表、任务、副本、商城等
+      placeholder: 例如：频道列表 / 深渊爆率
+  - type: textarea
+    id: description
+    attributes:
+      label: 问题描述
+      description: 发生了什么、影响谁
+      placeholder: 说人话就行
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: 复现步骤
+      placeholder: |
+        1. 启动 …
+        2. 点击 …
+        3. 看到 …
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: 期望结果 / 参考
+      description: 正常应该是什么样；有截图、日志、报错文本可贴（记得脱敏）
+  - type: textarea
+    id: notes
+    attributes:
+      label: 你已经试过什么 / 其他备注
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: 确认
+      options:
+        - label: 我确认内容里没有密钥、账号密码、私人信息等敏感内容
+          required: true

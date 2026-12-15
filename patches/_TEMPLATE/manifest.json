@@ -1,0 +1,17 @@
+{
+  "id": "v{版本号}-{YYYYMMDD}-{NN}",
+  "version": "{版本号}",
+  "title": "",
+  "author": "",
+  "date": "YYYY-MM-DD",
+  "applies_to": {
+    "baseline": "",
+    "commit": ""
+  },
+  "related_issue": "",
+  "files": [],
+  "sha256": "",
+  "risk": "low",
+  "test_status": "untested",
+  "notes": ""
+}

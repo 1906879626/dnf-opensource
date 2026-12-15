@@ -1,0 +1,21 @@
+{
+  "version": "{版本号}",
+  "codename": "",
+  "status": "planning",
+  "branch": "version/{版本号}",
+  "maintainers": [],
+  "baseline": {
+    "source": "",
+    "build": "",
+    "date": ""
+  },
+  "release": {
+    "tag": "",
+    "url": "",
+    "sha256": "",
+    "md5": "",
+    "size_bytes": 0
+  },
+  "bug_ledger": "BUGS.md",
+  "tutorial": "TUTORIAL.md"
+}

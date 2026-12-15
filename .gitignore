@@ -1,0 +1,45 @@
+# 端 / 资源 / 压缩包（一律走 Release 或网盘；规则见 docs/06-端与PVF不入库约定.md）
+*.pvf
+*.exe
+*.dll
+*.so
+*.lib
+*.pdb
+*.zip
+*.rar
+*.7z
+*.tar
+*.tgz
+*.gz
+*.bin
+*.img
+*.pak
+*.mp3
+*.ogg
+*.wav
+*.mp4
+*.avi
+*.wmv
+
+# 密钥 / 本地配置
+.env
+.env.*
+*.pem
+*.key
+*.pfx
+*.p12
+*.jks
+secrets/
+.local/
+
+# 运行 / 临时
+__pycache__/
+*.pyc
+.venv/
+venv/
+node_modules/
+*.log
+tmp/
+work/
+.DS_Store
+Thumbs.db
