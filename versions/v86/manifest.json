@@ -1,0 +1,21 @@
+{
+  "version": "86",
+  "codename": "",
+  "status": "runnable",
+  "branch": "version/86",
+  "maintainers": ["Gloria-GK-406"],
+  "baseline": {
+    "source": "https://github.com/Gloria-GK-406/DNF-Server-86-Version",
+    "build": "v0.4.3",
+    "date": "2026-12-24"
+  },
+  "release": {
+    "tag": "v0.4.3",
+    "url": "https://github.com/Gloria-GK-406/DNF-Server-86-Version/releases/tag/v0.4.3",
+    "sha256": "linux-x64:3894fdd8a3a3b0886f557344f1c6de0aad05ec6c8ae7069ac0cd65e783f2eed9 win-x64:883ed738f17afef7246aea8c346b8224687039dca99dc2871dcf8a3b46af25c6",
+    "md5": "",
+    "size_bytes": 0
+  },
+  "bug_ledger": "BUGS.md",
+  "tutorial": "TUTORIAL.md"
+}
