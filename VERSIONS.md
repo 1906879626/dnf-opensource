@@ -11,7 +11,7 @@
 | [v75](versions/v75/README.md) | `version/75` | 待认领 | 筹备中 | — | — |
 | [v80](versions/v80/README.md) | `version/80` | 待认领 | 筹备中 | — | — |
 | [v85](versions/v85/README.md) | `version/85` | 待认领 | 筹备中 | — | — |
-| [v86](versions/v86/README.md) | `version/86` | 待认领 | 筹备中 | — | — |
+| [v86](versions/v86/README.md) | `version/86` | @Gloria-GK-406 | 可运行 | [服务端 Release](https://github.com/Gloria-GK-406/DNF-Server-86-Version/releases) · [网盘](https://pan.baidu.com/s/1mJx2ukdpUvinqw4C4ViShg?pwd=v3h9)（提取码 `v3h9`） | 2026-12-27 |
 | [v90](versions/v90/README.md) | `version/90` | 待认领 | 筹备中 | — | — |
 | [v95](versions/v95/README.md) | `version/95` | 待认领 | 筹备中 | — | — |
 | [v100](versions/v100/README.md) | `version/100` | 待认领 | 筹备中 | — | — |
